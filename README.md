@@ -41,14 +41,6 @@ This project uses **Instance 8** from the public Nurse Rostering Benchmark.
 4. Apply feasibility-first Tabu-ILS to improve the generated schedules.
 5. Evaluate schedules based on hard constraint violations and soft constraint penalties.
 
-## Technologies
-
-- Python
-- PyTorch
-- Gym
-- NumPy
-- Pandas
-- Matplotlib
 
 ## References
 
